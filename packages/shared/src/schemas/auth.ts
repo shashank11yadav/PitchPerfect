@@ -77,7 +77,7 @@ export const ChangePasswordSchema = z
     newPassword: newPassword(),
   })
   .refine((value) => value.currentPassword !== value.newPassword, {
-    message: "New password must differ from the current password",
+    error: "New password must differ from the current password",
     path: ["newPassword"],
   });
 export type ChangePassword = z.infer<typeof ChangePasswordSchema>;

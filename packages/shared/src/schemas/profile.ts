@@ -22,7 +22,7 @@ const gradYear = () =>
         const { min, max } = gradYearRange();
         return value >= min && value <= max;
       },
-      { message: "Graduation year is out of range" },
+      { error: "Graduation year is out of range" },
     );
 
 /** Name fields shared by both roles. */

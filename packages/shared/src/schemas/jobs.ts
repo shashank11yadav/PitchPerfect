@@ -23,7 +23,7 @@ export const PaySchema = z.discriminatedUnion("type", [
   z
     .strictObject({ type: z.literal("range"), min: money(), max: money(), ...payTerms })
     .refine((pay) => pay.min <= pay.max, {
-      message: "Minimum pay must not exceed maximum pay",
+      error: "Minimum pay must not exceed maximum pay",
       path: ["max"],
     }),
   z.strictObject({ type: z.literal("exact"), amount: money(), ...payTerms }),
