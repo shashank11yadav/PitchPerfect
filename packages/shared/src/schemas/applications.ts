@@ -25,7 +25,7 @@ export type ApplicationStatusUpdate = z.infer<typeof ApplicationStatusUpdateSche
 
 export const InterviewSchema = z.strictObject({
   startsAt: z.iso.datetime({ offset: true }).refine((value) => Date.parse(value) > Date.now(), {
-    message: "Interview must be in the future",
+    error: "Interview must be in the future",
   }),
   meetingUrl: httpsUrl(),
 });

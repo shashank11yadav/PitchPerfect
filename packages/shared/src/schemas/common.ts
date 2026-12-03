@@ -64,7 +64,7 @@ export const turnText = () =>
           return length >= LIMITS.turnMinChars && length <= LIMITS.turnMaxChars;
         },
         {
-          message: `Message must be ${String(LIMITS.turnMinChars)}–${String(LIMITS.turnMaxChars)} characters`,
+          error: `Message must be ${String(LIMITS.turnMinChars)}–${String(LIMITS.turnMaxChars)} characters`,
         },
       ),
     );

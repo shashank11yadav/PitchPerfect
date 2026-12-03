@@ -27,7 +27,13 @@
  * and character modes render the full text once for assistive tech and hide the pieces.
  */
 
-import { AnimatePresence, motion, type TargetAndTransition, type Variants } from "motion/react";
+import {
+  AnimatePresence,
+  motion,
+  stagger,
+  type TargetAndTransition,
+  type Variants,
+} from "motion/react";
 import { memo } from "react";
 
 type Per = "word" | "char";
@@ -138,7 +144,7 @@ export function TextEffect({
     ...containerVariants,
     visible: {
       opacity: 1,
-      transition: { staggerChildren: STAGGER[per] / speedReveal, delayChildren: delay },
+      transition: { delayChildren: stagger(STAGGER[per] / speedReveal, { startDelay: delay }) },
     },
   };
 

@@ -83,7 +83,7 @@ export const ScorecardSchema = z.strictObject({
     )
     .length(RUBRIC_KEYS.length)
     .refine((dimensions) => new Set(dimensions.map((d) => d.key)).size === RUBRIC_KEYS.length, {
-      message: "Each rubric dimension must appear exactly once",
+      error: "Each rubric dimension must appear exactly once",
     }),
   strengths: listOfThree,
   improvements: listOfThree,
