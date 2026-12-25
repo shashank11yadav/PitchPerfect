@@ -44,11 +44,11 @@
     "jscpd": "5.4.4",
     "jsdom": "31.3.0",
     "knip": "6.57.0",
-    "mongodb": "7.9.1",
+    "mongodb": "8.0.0",
     "prettier": "3.10.3",
     "simple-git-hooks": "2.14.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
+    "typescript-eslint": "8.77.0",
     "vitest": "5.1.2"
   },
   "allowScripts": {
