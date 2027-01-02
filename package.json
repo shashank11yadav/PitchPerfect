@@ -41,14 +41,14 @@
     "eslint": "10.17.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react-hooks": "7.1.1",
-    "jscpd": "5.4.4",
+    "jscpd": "5.5.0",
     "jsdom": "31.3.0",
     "knip": "6.59.0",
-    "mongodb": "7.9.1",
+    "mongodb": "8.0.0",
     "prettier": "3.10.3",
     "simple-git-hooks": "2.14.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
+    "typescript-eslint": "8.79.0",
     "vitest": "5.1.2"
   },
   "allowScripts": {
